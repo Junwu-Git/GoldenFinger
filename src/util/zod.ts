@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 import { z } from 'zod';
 
+=======
+>>>>>>> 3d65fe0595527fdc5b3102cd8b02de412be37a22
 export function validateInplace<T>(schema: z.ZodType<T>, data: unknown): T {
   const result = parsePrettified(schema, data);
   return _.assign(data, result) as T;

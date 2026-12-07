@@ -1,10 +1,17 @@
 {
+<<<<<<< HEAD
   "name": "golden-finger",
+=======
+  "name": "<插件名称>",
+>>>>>>> 3d65fe0595527fdc5b3102cd8b02de412be37a22
   "version": "1.0.0",
   "scripts": {
     "build": "vite build",
     "watch": "vite build --watch --mode development",
+<<<<<<< HEAD
     "typecheck": "vue-tsc --noEmit",
+=======
+>>>>>>> 3d65fe0595527fdc5b3102cd8b02de412be37a22
     "format": "prettier --write \"src/**/*.{ts,tsx,js,jsx,css,scss,html,vue}\"",
     "lint": "eslint",
     "lint:fix": "eslint --fix"
@@ -50,7 +57,10 @@
     "vue-eslint-parser": "^10.5.1",
     "vue-loader": "^17.4.2",
     "vue-style-loader": "^4.1.3",
+<<<<<<< HEAD
     "vue-tsc": "^3.4.1",
+=======
+>>>>>>> 3d65fe0595527fdc5b3102cd8b02de412be37a22
     "yaml": "^2.9.1"
   },
   "dependencies": {
